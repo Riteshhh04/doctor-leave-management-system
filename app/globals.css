@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.6%;
+    --primary: 200 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 160 100% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 48 100% 50%;
+    --accent-foreground: 0 0% 3.6%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45.1%;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
